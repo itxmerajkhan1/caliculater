@@ -1,0 +1,181 @@
+body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      font-family: Arial, sans-serif;
+    }
+
+    .calculator {
+      background: #222;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      width: 320px;
+    }
+
+    #display {
+      width: 100%;
+      height: 60px;
+      font-size: 24px;
+      text-align: right;
+      padding: 10px;
+      border: none;
+      outline: none;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      background: #000;
+      color: #0f0;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    button {
+      padding: 20px;
+      font-size: 20px;
+      border: none;
+      border-radius: 10px;
+      background: #333;
+      color: white;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #555;
+    }
+
+    .equal {
+      background: #ff9500;
+      grid-column: span 2;
+    }
+
+    .equal:hover {
+      background: #e08900;
+    }
+
+    .clear {
+      background: red;
+      color: white;
+    }
+
+    .clear:hover {
+      background: darkred;
+    }
+    .backspace {
+      background: #ff6347;
+      color: white;
+    }
+    .backspace:hover {
+      background: #ff4500;
+    }
+    .scientific {
+      background: #4caf50;
+      color: white;
+    }
+    .scientific:hover {
+      background: #45a049;
+    }
+    .scientific button {
+      background: #555;
+      color: white;
+    }
+    .scientific button:hover {
+      background: #777;
+    }
+    .scientific .equal {
+      background: #ff9800;
+    }
+    .scientific .equal:hover {
+      background: #f57c00;
+    }
+    .scientific .clear {
+      background: #f44336;
+      color: white;
+    }
+    .scientific .clear:hover {
+      background: #d32f2f;
+    }
+    .scientific .backspace {
+      background: #ff5722;
+      color: white;
+    }
+    .scientific .backspace:hover {
+      background: #e64a19;
+    }
+    .scientific #display {
+      background: #121212;
+      color: #00ff00;
+    }
+    .scientific .buttons {
+      grid-template-columns: repeat(5, 1fr);
+    }
+    .scientific button {
+      padding: 15px;
+      font-size: 18px;
+    }
+    .scientific button:nth-child(5n) {
+      background: #2196f3;
+      color: white;
+    }
+
+    .scientific button:nth-child(5n):hover {
+      background: #1976d2;
+    }
+    .scientific button:nth-child(5n + 1) {
+      background: #f44336;
+      color: white;
+    }
+    .scientific button:nth-child(5n + 1):hover {
+      background: #d32f2f;
+    }
+    .scientific button:nth-child(5n + 2) {
+      background: #4caf50;
+      color: white;
+    }
+    .scientific button:nth-child(5n + 2):hover {
+      background: #388e3c;
+    }
+    .scientific button:nth-child(5n + 3) {
+      background: #ff9800;
+      color: white;
+    }
+    .scientific button:nth-child(5n + 3):hover {
+      background: #f57c00;
+    }
+    .scientific button:nth-child(5n + 4) {
+      background: #9c27b0;
+      color: white;
+    }
+    .scientific button:nth-child(5n + 4):hover {
+      background: #7b1fa2;
+    }
+    .scientific button:nth-child(5n + 5) {
+      background: #3f51b5;
+      color: white;
+    }
+    .scientific button:nth-child(5n + 5):hover {
+      background: #303f9f;
+    }
+    .scientific .scientific-functions {
+      grid-column: span 2;
+    }
+    .scientific .scientific-functions button {
+      padding: 15px;
+      font-size: 18px;
+      background: #555;
+      color: white;
+    }
+    .scientific .scientific-functions button:hover {
+      background: #777;
+    }
+    .scientific .scientific-functions button:nth-child(1) {
+      background: #2196f3;
+      color: white;
+    }
+    
